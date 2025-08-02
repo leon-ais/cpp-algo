@@ -1,0 +1,41 @@
+/**
+ * File: vertex.h
+ * Created Time: 2025-08-02
+ * Created Time: 2025-08-02
+ * Author: leon-ais (leon_ais@qq.com)
+ */
+
+#pragma once
+#ifndef __VERTEX_H
+#define __VERTEX_H
+
+#include <vector>
+
+using namespace std;
+
+/* 顶点类 */
+struct Vertex {
+    int val;
+    Vertex(int x) : val(x) {
+    }
+};
+
+/* 输入值列表 vals ，返回顶点列表 vets */
+vector<Vertex *> valsToVets(vector<int> vals) {
+    vector<Vertex *> vets;
+    for (int val : vals) {
+        vets.push_back(new Vertex(val));
+    }
+    return vets;
+}
+
+/* 输入顶点列表 vets ，返回值列表 vals */
+vector<int> vetsToVals(vector<Vertex *> vets) {
+    vector<int> vals;
+    for (Vertex *vet : vets) {
+        vals.push_back(vet->val);
+    }
+    return vals;
+}
+
+#endif //__VERTEX_H
