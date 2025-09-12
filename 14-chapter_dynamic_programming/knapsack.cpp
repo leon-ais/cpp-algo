@@ -1,6 +1,10 @@
-#include <algorithm>
-#include <iostream>
+/**
+ * File: knapsack.cpp
+ * Created Time: 2025-08-02
+ * Author: leon-ais (leon_ais@qq.com)
+ */
 
+#include "../utils/common.h"
 
 /* 0-1 背包：暴力搜索 */
 int knapsackDFS(vector<int> &wgt, vector<int> &val, int i, int c) {
